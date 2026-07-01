@@ -1,0 +1,626 @@
+/* ========== RESET И БАЗОВЫЕ НАСТРОЙКИ ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    background: #BECFBC;
+}
+
+body {
+    background: #BECFBC;
+    font-family: 'Wulkan Display', 'Playfair Display', 'Times New Roman', serif;
+    line-height: 1.2;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ========== ПОДКЛЮЧЕНИЕ ШРИФТА ========== */
+@font-face {
+    font-family: 'Wulkan Display';
+    src: url('fonts/WulkanDisplayMedium.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Wulkan Display';
+    src: url('fonts/WulkanDisplayMedium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ========== ГЛАВНЫЙ КОНТЕЙНЕР ========== */
+.page-container {
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0;
+    margin: 0;
+    gap: 0;
+    width: 100%;
+}
+
+.wedding-block {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    line-height: 0;
+}
+
+/* ================================================================ */
+/* ========== БЛОК 1 ========== */
+/* ================================================================ */
+.hero-card {
+    width: 393px;
+    height: 735px;
+    position: relative;
+    background: #BECFBC;
+    overflow: hidden;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.hero-content {
+    width: 393px;
+    height: 735px;
+    position: relative;
+}
+
+.hero-names {
+    left: 84px;
+    top: 20px;              /* ← СДВИНУТО НИЖЕ (было 0px) */
+    position: absolute;
+    text-align: center;
+    color: #131306;
+    font-size: 56px;
+    font-family: 'Wulkan Display', serif;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.hero-photo-wrapper {
+    width: 393px;
+    height: 573px;
+    position: absolute;
+    left: 0;
+    top: 162px;
+    background: black;
+    overflow: hidden;
+    border-top-left-radius: 200px;
+    border-bottom-right-radius: 200px;
+}
+
+.hero-photo {
+    width: 500px;
+    height: 756px;
+    position: absolute;
+    left: -40px;
+    top: -162px;
+    object-fit: cover;
+}
+
+/* ================================================================ */
+/* ========== БЛОК 2 ========== */
+/* ================================================================ */
+.greeting-card {
+    width: 393px;
+    height: 318px;
+    position: relative;
+    background: #BECFBC;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.greeting-content {
+    width: 324px;
+    left: 35px;
+    top: 80px;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 11px;
+}
+
+.greeting-date {
+    align-self: stretch;
+    text-align: center;
+    color: #131306;
+    font-size: 56px;
+    font-family: 'Wulkan Display', serif;
+    font-weight: 500;
+    transform: translateY(-30px);  
+}
+
+.greeting-text {
+    align-self: stretch;
+    text-align: center;
+    color: #131306;
+    font-size: 25px;
+    font-family: 'Wulkan Display', serif;
+    font-weight: 500;
+    line-height: 25px;
+}
+
+/* ================================================================ */
+/* ========== БЛОК 3 ========== */
+/* ================================================================ */
+.schedule-card {
+    width: 393px;
+    height: 530px;
+    position: relative;
+    background: #BECFBC;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.schedule-content {
+    width: 368px;
+    left: 13px;
+    top: 21px;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 27px;
+}
+
+.schedule-title {
+    align-self: stretch;
+    text-align: center;
+    color: #131306;
+    font-size: 37px;
+    font-family: 'Wulkan Display', serif;
+    font-weight: 500;
+    line-height: 30px;
+}
+
+.schedule-list {
+    width: 333px;
+    padding: 24px 9px;
+    background: #294236;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.schedule-item {
+    align-self: stretch;
+    text-align: center;
+}
+
+.schedule-time {
+    color: white;
+    font-size: 25px;
+    font-family: 'Wulkan Display', serif;
+    font-weight: 500;
+    line-height: 20px;
+}
+
+.schedule-desc {
+    color: white;
+    font-size: 15px;
+    font-family: 'Wulkan Display', serif;
+    font-weight: 500;
+    line-height: 20px;
+}
+
+/* ================================================================ */
+/* ========== БЛОК 4 ========== */
+/* ================================================================ */
+.venue-card {
+    width: 393px;
+    height: 460px;
+    position: relative;
+    background: #BECFBC;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.venue-content {
+    width: 368px;
+    left: 13px;
+    top: 27px;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 15px;
+}
+
+.venue-title {
+    align-self: stretch;
+    text-align: center;
+    color: #131306;
+    font-size: 37px;
+    font-family: 'Wulkan Display', serif;
+    font-weight: 500;
+    line-height: 30px;
+}
+
+.venue-box {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 9px;
+}
+
+.venue-photo-wrapper {
+    width: 309px;
+    height: 238px;
+    background: white;
+    overflow: hidden;
+    border-radius: 21px;
+}
+
+.venue-photo-wrapper a {
+    display: block;
+    text-decoration: none;
+}
+
+.venue-photo {
+    width: 325px;
+    height: 405px;
+    position: relative;
+    left: -7px;
+    top: -83px;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.venue-hint {
+    align-self: stretch;
+    text-align: center;
+    color: #616161;
+    font-size: 13px;
+    font-family: 'Wulkan Display', serif;
+    font-weight: 500;
+    line-height: 20px;
+}
+
+.venue-address {
+    width: 315px;
+    text-align: center;
+    color: #131306;
+    font-size: 15px;
+    font-family: 'Wulkan Display', serif;
+    font-weight: 500;
+    line-height: 20px;
+}
+
+/* ================================================================ */
+/* ========== БЛОК 5 ========== */
+/* ================================================================ */
+.dresscode-card {
+    width: 393px;
+    height: 266px;
+    position: relative;
+    background: #BECFBC;
+    overflow: hidden;
+    margin: 0 auto;
+    transform: translateY(-20px);  /* ← сдвигает блок вверх */
+}
+
+.dresscode-content {
+    width: 382px;
+    left: 6px;
+    top: 21px;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.dresscode-title {
+    align-self: stretch;
+    text-align: center;
+    color: #131306;
+    font-size: 40px;
+    font-family: 'Wulkan Display', serif;
+    font-weight: 500;
+    line-height: 45px;
+}
+
+.dresscode-subtitle {
+    align-self: stretch;
+    text-align: center;
+    color: #131306;
+    font-size: 20px;
+    font-family: 'Wulkan Display', serif;
+    font-weight: 500;
+    line-height: 20px;
+}
+
+.dresscode-colors {
+    align-self: stretch;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+}
+
+.color-box {
+    width: 57px;
+    height: 75px;
+}
+
+/* ================================================================ */
+/* ========== БЛОК 6 ========== */
+/* ================================================================ */
+.organizer-card {
+    width: 393px;
+    height: 517px;
+    position: relative;
+    background: #294236;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.organizer-content {
+    width: 382px;
+    left: 6px;
+    top: 55px;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+}
+
+.organizer-title {
+    align-self: stretch;
+    text-align: center;
+    color: white;
+    font-size: 40px;
+    font-family: 'Wulkan Display', serif;
+    font-weight: 500;
+    line-height: 35px;
+}
+
+.organizer-list {
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 11px;
+}
+
+.org-item {
+    align-self: stretch;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    font-family: 'Wulkan Display', serif;
+    font-weight: 500;
+    line-height: 20px;
+}
+
+.org-dot {
+    width: 15px;
+    height: 15px;
+    background: white;
+    border-radius: 9999px;
+}
+
+.organizer-button {
+    width: 346px;
+    height: 48px;
+    padding: 13px 47px 13px 53px;
+    background: #BECFBC;
+    border-radius: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #131306;
+    font-size: 20px;
+    font-family: 'Wulkan Display', serif;
+    font-weight: 500;
+    line-height: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    border: none;
+}
+
+.organizer-button:hover {
+    background: #a8bba6;
+    transform: scale(1.02);
+}
+
+/* ================================================================ */
+/* ========== БЛОК: КОНТАКТЫ ДИЗАЙНЕРА ========== */
+/* ================================================================ */
+.designer-card {
+    width: 394px;
+    height: 172px;
+    position: relative;
+    background: #BECFBC;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.designer-content {
+    width: 335px;
+    left: 29px;
+    top: 30px;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 11px;
+}
+
+.designer-title {
+    text-align: center;
+    color: #131306;
+    font-size: 30px;
+    font-family: 'Caslon Becker No540 Swash', serif;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 20px;
+}
+
+.designer-info {
+    align-self: stretch;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 78px;
+}
+
+.designer-photo {
+    width: 73px;
+    height: 72px;
+    background: white;
+    overflow: hidden;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.designer-photo img {
+    width: 90px;
+    height: 114px;
+    object-fit: cover;
+    position: relative;
+    left: 0px;
+    top: -20px;
+}
+
+.designer-links {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+     gap: 20px;  
+}
+
+.designer-link {
+    width: 72px;
+    height: 40px;
+    padding-bottom: 3px;
+    padding-left: 17px;
+    padding-right: 17px;
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.designer-link:hover {
+    opacity: 0.8;
+    transform: scale(1.02);
+}
+
+.designer-link.tg-link {
+    margin-right: 0;
+}
+
+.designer-link.vk-link {
+    margin-left: 0;
+}
+
+.link-text {
+    text-align: center;
+    color: #131306;
+    font-size: 20px;
+    font-family: 'Wulkan Display', serif;
+    font-weight: 500;
+    line-height: 20px;
+}
+
+/* ================================================================ */
+/* ========== МОБИЛЬНЫЙ ФИКС ========== */
+/* ================================================================ */
+@media (max-width: 480px) {
+    body {
+        background: #BECFBC !important;
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        width: 100%;
+    }
+    
+    .page-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+        background: #BECFBC !important;
+    }
+    
+    .wedding-block {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        line-height: 0;
+    }
+    
+    .hero-card,
+    .greeting-card,
+    .schedule-card,
+    .venue-card,
+    .dresscode-card,
+    .organizer-card {
+        width: 393px;
+        transform: scale(calc(100vw / 393));
+        transform-origin: top center;
+        margin: 0 auto;
+        flex-shrink: 0;
+        display: block;
+    }
+    
+    @media (max-width: 360px) {
+        .hero-card,
+        .greeting-card,
+        .schedule-card,
+        .venue-card,
+        .dresscode-card,
+        .organizer-card {
+            transform: scale(0.85);
+        }
+    }
+}
